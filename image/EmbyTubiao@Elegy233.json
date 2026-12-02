@@ -1,11 +1,14 @@
 {
-"name":"自用Emby图标包@Elegy233", 
-"description":"什么时候支持自定义上传（", 
-"icons":
-    [
-
-	{"name":"mygo", "url":"https://raw.giteeusercontent.com/wan0ge/extract-pure-links/raw/master/image/mygo.png"},
-	{"name":"mygoemby", "url":"https://raw.giteeusercontent.com/wan0ge/extract-pure-links/raw/master/image/mygoemby.png"},
-
-    ]
+  "name": "自用Emby图标包@Elegy233",
+  "description": "什么时候支持自定义上传（",
+  "icons": [
+    {
+      "name": "mygo",
+      "url": "https://raw.giteeusercontent.com/wan0ge/extract-pure-links/raw/master/image/mygo.png"
+    },
+    {
+      "name": "mygoemby",
+      "url": "https://raw.giteeusercontent.com/wan0ge/extract-pure-links/raw/master/image/mygoemby.png"
+    }
+  ]
 }
